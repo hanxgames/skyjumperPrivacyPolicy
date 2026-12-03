@@ -1,122 +1,268 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Privacy Policy - Hantro: Sky Jumper</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy / Gizlilik Politikası – Hantro: Sky Jumper</title>
 <style>
-body {
-  font-family: -apple-system, BlinkMacSystemFont, Arial, sans-serif;
-  max-width: 900px;
-  margin: 40px auto;
-  padding: 20px;
-  line-height: 1.7;
-  color: #333;
-}
-h1, h2 {
-  color: #111;
-}
-h1 {
-  margin-bottom: 10px;
-}
-.section {
-  margin-top: 25px;
-}
-ul {
-  padding-left: 20px;
-}
-.footer {
-  margin-top: 40px;
-  font-size: 14px;
-  color: #666;
-}
+:root { color-scheme: light dark; --fg:#1d1d1f; --bg:#ffffff; --muted:#5b5b60; --line:#d7d7dc; --link:#0b57d0; --mark-bg:#fff2a8; --mark-fg:#3b2f00; --code-bg:#f1f1f4; }
+@media (prefers-color-scheme: dark) { :root { --fg:#ececf0; --bg:#17171a; --muted:#a4a4ad; --line:#3a3a42; --link:#8ab4f8; --mark-bg:#5a4a00; --mark-fg:#fff3c4; --code-bg:#26262b; } }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; }
+main { max-width: 820px; margin: 0 auto; padding: 24px 16px 64px; }
+h1 { font-size: 1.5rem; line-height: 1.3; margin: 0 0 8px; }
+h2 { font-size: 1.45rem; line-height: 1.3; margin: 2.2rem 0 .6rem; padding-top: .4rem; }
+h3 { font-size: 1.15rem; margin: 1.8rem 0 .4rem; }
+h4 { font-size: 1rem; margin: 1.4rem 0 .3rem; }
+p, ul { margin: .7rem 0; }
+ul { padding-left: 1.3rem; }
+li { margin: .25rem 0; }
+a { color: var(--link); overflow-wrap: anywhere; }
+nav.lang { display: flex; gap: 12px; margin: 0 0 20px; }
+nav.lang a { border: 1px solid var(--line); border-radius: 8px; padding: 6px 14px; text-decoration: none; font-weight: 600; }
+section.policy { border-top: 1px solid var(--line); margin-top: 32px; padding-top: 8px; }
+mark.owner { background: var(--mark-bg); color: var(--mark-fg); padding: 1px 4px; border-radius: 4px; }
+code { background: var(--code-bg); padding: 1px 5px; border-radius: 4px; font-size: .92em; }
+.tablewrap { overflow-x: auto; margin: 1rem 0; }
+table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: .95rem; }
+th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+th { background: var(--code-bg); }
+footer { margin-top: 40px; color: var(--muted); font-size: .9rem; }
 </style>
 </head>
 <body>
+<main>
+<h1>Hantro: Sky Jumper – Privacy Policy / Gizlilik Politikası</h1>
+<nav class="lang" aria-label="Language / Dil">
+<a href="#english" hreflang="en">English</a>
+<a href="#turkce" hreflang="tr">Türkçe</a>
+</nav>
 
-<h1>Privacy Policy</h1>
-<p>This privacy policy applies to the Hantro: Sky Jumper app ("Application"), created by HanX Games ("Service Provider") as a Free service. This service is provided "AS IS".</p>
-
-<div class="section">
-<h2>Information Collection and Use</h2>
-<p>The Application collects information when you download and use it. This may include:</p>
+<section class="policy" id="english" lang="en">
+<h2>Privacy Policy – Hantro: Sky Jumper (version 2.0 and later)</h2>
+<p><strong>Effective date:</strong> 3 December 2026</p>
+<p>This privacy policy applies to the game "Hantro: Sky Jumper" for Android and iOS, from version 2.0 on (the "Application"). The Application was created by HanX Games (the "Service Provider") as a free service and is provided "AS IS". It contains ads and optional in-app purchases.</p>
+<p>If you still play an older version (1.x) that uses a registered e-mail account, please read section 10 as well.</p>
+<h3>In short</h3>
 <ul>
-<li>IP address</li>
-<li>Device identifiers and device information</li>
-<li>Usage data (pages visited, session duration, timestamps)</li>
-<li>Operating system and device type</li>
+<li>There is no sign-up or login. The game does not ask for or store your name, e-mail address, phone number, contacts, photos, precise location or any free text.</li>
+<li>The game creates a random, anonymous player id for each installation. It is used for the rankings and for the cloud copy of your save.</li>
+<li>Ads come from Google AdMob. Where the law requires it, you are asked for consent first. On iPhone and iPad, the system asks whether the game may track you.</li>
+<li>Analytics follow your consent choices. Crash reports go to Google (Firebase Crashlytics) and do not carry your player id.</li>
+<li>Purchases are handled by Google Play or the App Store. The game never sees your card.</li>
+<li>We do not sell your data. Everything the game sends travels over HTTPS (TLS).</li>
+<li>There is no "delete my data" button in the game yet. You can ask us by e-mail (section 8).</li>
 </ul>
-
-<p>The Service Provider may request personally identifiable information such as:</p>
+<h3 id="en-1">1. What we collect, why, and where it goes</h3>
+<p>Some identifiers below, such as the advertising ID, can count as personal data under the law even though they do not tell us who you are. We treat them as personal data.</p>
+<h4 id="en-1-1">1.1 Ads and the advertising ID (Google AdMob)</h4>
+<p>The game shows ads through the Google Mobile Ads SDK (Google AdMob). To request and show ads, measure them and prevent fraud, the SDK collects and sends to Google:</p>
 <ul>
-<li>Email address (if account is used)</li>
-<li>User ID or profile data</li>
+<li>your IP address (from which Google can estimate your general location),</li>
+<li>the advertising ID of your device (the Android advertising ID; on iOS the IDFA, only if you allowed tracking) and the app set ID,</li>
+<li>how you interact with ads and the app (for example app launch, taps, video views),</li>
+<li>diagnostic information (crash logs, app launch time, hang rate, energy usage).</li>
 </ul>
-
-<p>The Application does not collect precise location data.</p>
-</div>
-
-<div class="section">
-<h2>Third-Party Services</h2>
-<p>The Application may use third-party services, including:</p>
+<p>This happens after the consent step described in section 3. Purposes: advertising, analytics and fraud prevention. Rewarded videos are optional. The purchase "Remove Ads" removes the ads between runs and the banner in the lobby.</p>
+<h4 id="en-1-2">1.2 Analytics (Google Analytics for Firebase)</h4>
+<p>We use Google Analytics for Firebase to understand how the game is played and to improve it. It receives:</p>
 <ul>
-<li>Google AdMob (Advertising)</li>
-<li>Firebase Analytics (Usage analytics)</li>
+<li>the game's own events: the start and end of a run (with metres and coins), steps in the shop, chests, missions, the season pass and the ad flow, item ids and prices in game currency. These events contain no name, e-mail address or user id;</li>
+<li>what the SDK collects automatically: an app-instance ID, an approximate location derived from your (masked) IP address, device model, operating system and app version, first open and session start, and in-app purchase events;</li>
+<li>on Android, the advertising ID, but only when you have granted ad storage.</li>
 </ul>
-<p>These services may collect device identifiers and usage data according to their own privacy policies.</p>
-</div>
-
-<div class="section">
-<h2>Advertising and Tracking</h2>
-<p>The Application may display ads from third-party providers. These providers may use device data to deliver relevant ads.</p>
-<p>Where required, user consent will be requested in accordance with Apple's App Tracking Transparency (ATT) framework.</p>
-</div>
-
-<div class="section">
-<h2>Data Sharing</h2>
-<p>Limited data may be shared with third-party services for analytics and advertising purposes. Data is handled according to their privacy policies.</p>
-<p>Data may also be disclosed:</p>
+<p>We do not set a user id in Analytics. Collection is switched off in the game by default and is switched on only when the rules in section 3 allow it. Events that happen before your consent answer is known are held on your phone and are sent or discarded once the answer is there.</p>
+<h4 id="en-1-3">1.3 Crash reports (Firebase Crashlytics)</h4>
+<p>When the game crashes, or when an error is caught, Crashlytics sends Google a report with the stack trace, relevant app state, device and operating system information and a Crashlytics installation id (a random UUID). The game adds two labels: the type of build (release, test or development) and the version of the game engine. If analytics is on, the last analytics events are attached as breadcrumbs. Your player id is deliberately <strong>not</strong> attached. Crash reports are sent for every player because they are needed to keep the game working; they are not controlled by the consent form.</p>
+<h4 id="en-1-4">1.4 Game settings from the server (Firebase Remote Config and Installations)</h4>
+<p>At start, at most once every 12 hours, the game asks Firebase Remote Config for settings. To choose the values, Google receives your country code, language code, time zone, operating system version, the app id and package name, and a Firebase installation id (which Google says does not uniquely identify a user or a physical device).</p>
+<h4 id="en-1-5">1.5 Anonymous player id (Firebase Authentication)</h4>
+<p>In the background, the game creates one anonymous account per installation. It is only a random id: no e-mail address, name, phone number, Google account or Apple account is involved. When the account is created, Google receives your IP address and user agent (for abuse prevention). On iOS the anonymous account survives a reinstall of the game; on Android it is lost together with the game's data, unless Android's own backup restores it.</p>
+<h4 id="en-1-6">1.6 Rankings (Cloud Firestore)</h4>
+<p>After runs, the game sends to our database (Cloud Firestore, hosted by Google), under your anonymous id: your best height in metres, your best score of today's Daily Run, up to six item ids that your hero wears, and the server time. <strong>Other players can see</strong> these rankings: your entry appears as "Player XXXX" (the first four characters of your id), with the score and the items worn. Your name or e-mail address is never part of it.</p>
+<h4 id="en-1-7">1.7 Cloud copy of your save (Cloud Firestore)</h4>
+<p>At most once a minute, and when the game is paused, the game uploads a copy of your save file under your anonymous id: coins, gems, items, progress, settings, your best height, the number of runs, and the store transaction ids of purchases that were already granted (so that a purchase is never granted twice). Only the same anonymous id can read this copy. The copy is restored only onto a fresh installation of the game that signs in with the same anonymous id.</p>
+<h4 id="en-1-8">1.8 Purchases</h4>
+<p>Payments are processed by Google Play or by the Apple App Store, under their own terms and privacy policies. The game never sees your card or payment details. The game sells gem packs, a Starter Pack, Remove Ads, the Season Pass Premium and a Royal Bundle; there are no subscriptions. The game keeps only which items were bought, together with the store's transaction ids, in your save and its cloud copy. When analytics is on (section 3), the game's purchase events (the product id) and Google Analytics' automatic in-app purchase events are also recorded. The purchasing library the game uses (Unity In-App Purchasing, by Unity Technologies) may send the product id, the store's transaction id and the store receipt of a purchase, together with basic device information, to Unity's servers.</p>
+<h4 id="en-1-9">1.9 What we do not collect</h4>
+<p>Name, e-mail address, address, phone number, contacts, photos or videos, audio, files, calendar, messages, web browsing history, health data, payment card details, precise location.</p>
+<h3 id="en-2">2. Who receives data</h3>
+<div class="tablewrap"><table>
+<thead><tr><th scope="col">Provider</th><th scope="col">What it receives</th><th scope="col">Its policy</th></tr></thead>
+<tbody>
+<tr><td>Google (Google Mobile Ads / AdMob, User Messaging Platform)</td><td>ad data from section 1.1 and your consent answer</td><td><a href="https://policies.google.com/technologies/partner-sites" rel="noopener noreferrer">How Google uses information from apps that use its services</a>, <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a></td></tr>
+<tr><td>Google (Firebase: Analytics, Crashlytics, Remote Config, Installations, Authentication)</td><td>data from sections 1.2 to 1.5, as our service provider</td><td><a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer">Privacy and Security in Firebase</a>, <a href="https://support.google.com/analytics/answer/6004245" rel="noopener noreferrer">Google Analytics: safeguarding your data</a></td></tr>
+<tr><td>Google (Cloud Firestore, our database)</td><td>rankings and save copy from sections 1.6 and 1.7, as our service provider</td><td><a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer">Privacy and Security in Firebase</a></td></tr>
+<tr><td>Google Play / Apple App Store</td><td>purchases, handled by the store</td><td><a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a>, <a href="https://www.apple.com/legal/privacy/" rel="noopener noreferrer">Apple Privacy Policy</a></td></tr>
+<tr><td>Unity Technologies (Unity In-App Purchasing)</td><td>purchase data from section 1.8</td><td><a href="https://unity.com/legal/privacy-policy" rel="noopener noreferrer">Unity Privacy Policy</a></td></tr>
+</tbody>
+</table></div>
+<p>The ads SDK shares the data in section 1.1 with Google for advertising, analytics and fraud prevention. Firebase processes data for us as a service provider. Other players see only what is described in section 1.6.</p>
+<p>We may also disclose data when the law requires it (for example to answer a subpoena or a similar legal process), when we believe in good faith that this is necessary to protect our rights, your safety or the safety of others, to investigate fraud, or to answer a government request, and to trusted service providers who work on our behalf and have agreed to follow the rules of this policy.</p>
+<h3 id="en-3">3. Consent and your choices</h3>
+<p><strong>Ads.</strong> Where the law requires it (the European Economic Area, the United Kingdom, Switzerland and some US states), Google's consent message is shown when you first start the game, before any ad is requested. You can change your answer at any time in the game under <strong>Settings → Privacy</strong>: where a consent message applies, this reopens your choices; elsewhere it opens this policy.</p>
+<p><strong>iPhone and iPad.</strong> The game asks, with the system's App Tracking Transparency prompt, whether it may track you across other companies' apps and websites. The advertising identifier (IDFA) is read only if you allow it. You can change this at any time in the system settings under Privacy &amp; Security → Tracking (<a href="https://support.apple.com/en-us/102420" rel="noopener noreferrer">Apple: if an app asks to track your activity</a>).</p>
+<p><strong>Android.</strong> You can delete or reset the advertising ID in your device's settings (the menu path depends on the device and Android version; it is usually under Privacy or Google → Ads). You can manage personalised ads at <a href="https://myadcenter.google.com/" rel="noopener noreferrer">Google Ad Settings</a>. Turning personalised ads off does not remove ads.</p>
+<p><strong>Analytics.</strong> Analytics follows the consent answer:</p>
 <ul>
-<li>To comply with legal obligations</li>
-<li>To protect rights and safety</li>
-<li>To trusted service providers under confidentiality agreements</li>
+<li>Where no consent message is required, analytics is on.</li>
+<li>Where the European rules apply (EEA, UK), analytics is on only if you allow storing and accessing information on your device; the advertising-related signals follow your choices for the matching purposes. Without that permission nothing is sent.</li>
+<li>If you have not answered the consent message, analytics is off.</li>
+<li>If the game cannot tell whether consent is required (no answer is available), analytics is on only if ads may be requested and your phone is clearly set up outside the EEA, the UK and Switzerland (SIM card, network, language and time zone). It then uses analytics storage only; all advertising signals are denied, so no advertising ID reaches Analytics. Any European signal, or no signal at all, keeps analytics off.</li>
 </ul>
-</div>
+<p><strong>Crash reports</strong> are not controlled by the consent message (see section 1.3). They carry no player id.</p>
+<p><strong>Uninstalling</strong> the game stops all collection by the game. It does not by itself delete data that is already stored on our servers or with Google; see sections 4 and 8.</p>
+<h3 id="en-4">4. How long we keep data</h3>
+<ul>
+<li><strong>On your phone:</strong> until you uninstall the game or remove its data.</li>
+<li><strong>Rankings and cloud copy of your save:</strong> kept until you ask us to delete them, or until the online service of the game is closed. We delete them when you ask (section 8).</li>
+<li><strong>Analytics data:</strong> kept by Google for the period set in our Firebase settings, which is at most 14 months.</li>
+<li><strong>Crash reports, ad data and other data held by Google:</strong> kept by Google under its own terms (section 2). Firebase states that it keeps the IP addresses logged at sign-in for a few weeks.</li>
+<li><strong>Purchase records:</strong> kept by Google Play or Apple under their own policies; the game keeps the transaction ids described in section 1.7 for as long as your save exists.</li>
+</ul>
+<h3 id="en-5">5. Children</h3>
+<p>The Google Play listing of the game is for adults (18 and over). The game is not directed at children under 13, and we do not knowingly collect personal information from children. If you believe a child has used the game and data about them has been collected, please write to us at the address in section 11 so that we can take the necessary action. Where the law of your country sets a minimum age for consenting to the processing of personal data (up to 16 in some countries), you must have reached it to use the game, or your parent or guardian must agree on your behalf.</p>
+<h3 id="en-6">6. International transfers</h3>
+<p>Google and its affiliates process data in the United States and in other countries where they operate, so your data can leave your country. Google describes the safeguards it uses (for example standard contractual clauses and its certification under the EU-U.S. and Swiss-U.S. Data Privacy Frameworks) in the documents linked in section 2. Our database (Cloud Firestore) is hosted in Google's europe-west1 region (Belgium, European Union).</p>
+<h3 id="en-7">7. Security</h3>
+<p>All data the game sends travels over HTTPS (TLS). The cloud copy of your save can be read only with the same anonymous id. We use physical, electronic and procedural safeguards to protect the information we process, but no system is perfectly secure.</p>
+<h3 id="en-8">8. Your rights, and how to ask for access or deletion</h3>
+<p>Depending on where you live, you can have the right to ask for access to your data, to have it corrected or deleted, to object to or restrict its processing, to withdraw a consent you gave (at any time, as described in section 3) and to complain to your data protection authority. This includes users in the European Economic Area, who have the right to access, correct or delete their data.</p>
+<p><strong>There is no button in the game to delete or export your data.</strong> To ask for access or deletion, write to <strong>hanxdestek@gmail.com</strong>. We will answer in a reasonable time. Your data is kept under a random id, not under your name or e-mail address, so we can find it only if we can identify that id. The game does not show this id, so please tell us in your e-mail which game you mean, the model of your phone, roughly when you first played, your best height as the game shows it and, if you can see it, the name of your entry in the Ranks screen ("Player XXXX"). We use these to look for your entry. If we cannot identify your data with reasonable certainty, we will tell you so. Removing the game from your phone deletes the copy kept on the device.</p>
+<p>You can reset the advertising ID and change consent at any time yourself (section 3).</p>
+<h3 id="en-9">9. Changes</h3>
+<p>We may update this policy. We will do so by publishing the new version on this page with a new effective date; please look at it from time to time. If you keep using the game after a change, that means you accept the change, except where the law requires your consent: ads and analytics always stay under your consent choices.</p>
+<h3 id="en-10">10. Players of older versions (1.x)</h3>
+<p>Until version 2.0 replaces it on your device, the older version of Hantro: Sky Jumper may still be live, and it can use a registered e-mail account. For those versions the earlier privacy policy (effective 2026-02-20) said:</p>
+<ul>
+<li>The Application may collect your IP address, device identifiers and device information, usage data (pages visited, session duration, timestamps), and the operating system and device type. It does not collect precise location data.</li>
+<li>The Service Provider may request personally identifiable information such as an e-mail address (if an account is used), and a user id or profile data.</li>
+<li>The Application used Google AdMob (advertising) and Firebase Analytics (usage analytics). Where required, consent was requested in line with Apple's App Tracking Transparency framework.</li>
+<li>Data is kept as long as necessary to provide the service and for a reasonable time afterwards. You can stop collection by uninstalling the app, and you can ask for deletion at hanxdestek@gmail.com.</li>
+</ul>
+<ul>
+<li>For a registered account, those versions also store on our servers (Google Firebase) the player name you chose, your game progress and in-game balances, and your ranking scores; other players can see your player name and scores in the rankings.</li>
+</ul>
+<p>Sections 5, 7, 8, 9 and 11 of this policy apply to older versions too.</p>
+<h3 id="en-11">11. Contact</h3>
+<p>If you have questions about privacy in the Application, or about this policy, write to HanX Games at <strong>hanxdestek@gmail.com</strong>.</p>
+<p><strong>Effective date:</strong> 3 December 2026</p>
+</section>
 
-<div class="section">
-<h2>Data Retention</h2>
-<p>Data is retained as long as necessary for providing the service.</p>
-<p>You may request deletion by contacting: <strong>hanxdestek@gmail.com</strong></p>
-</div>
+<section class="policy" id="turkce" lang="tr">
+<h2>Gizlilik Politikası – Hantro: Sky Jumper (2.0 ve sonraki sürümler)</h2>
+<p><strong>Yürürlük tarihi:</strong> 3 Aralık 2026</p>
+<p>Bu gizlilik politikası, "Hantro: Sky Jumper" oyununun Android ve iOS için 2.0 ve sonraki sürümleri için geçerlidir ("Uygulama"). Uygulama, HanX Games ("Hizmet Sağlayıcı") tarafından ücretsiz bir hizmet olarak oluşturulmuştur ve "OLDUĞU GİBİ" sunulur. Reklam içerir ve isteğe bağlı uygulama içi satın almalar sunar.</p>
+<p>Hâlâ kayıtlı bir e-posta hesabı kullanan eski bir sürümü (1.x) oynuyorsanız lütfen 10. bölümü de okuyun.</p>
+<h3>Kısaca</h3>
+<ul>
+<li>Üyelik veya giriş yoktur. Oyun adınızı, e-posta adresinizi, telefon numaranızı, rehberinizi, fotoğraflarınızı, kesin konumunuzu veya serbest yazı metni istemez ve saklamaz.</li>
+<li>Oyun her kurulum için rastgele, anonim bir oyuncu kimliği oluşturur. Bu kimlik sıralamalar ve kayıt dosyanızın bulut kopyası için kullanılır.</li>
+<li>Reklamlar Google AdMob üzerinden gelir. Yasa gerektirdiğinde önce onayınız istenir. iPhone ve iPad'de sistem, oyunun sizi izleyip izleyemeyeceğini sorar.</li>
+<li>Analitik, onay tercihlerinize uyar. Çökme raporları Google'a (Firebase Crashlytics) gider ve oyuncu kimliğinizi taşımaz.</li>
+<li>Satın almaları Google Play veya App Store yürütür. Oyun kartınızı hiçbir zaman görmez.</li>
+<li>Verilerinizi satmıyoruz. Oyunun gönderdiği her şey HTTPS (TLS) ile iletilir.</li>
+<li>Oyunda henüz "verilerimi sil" düğmesi yoktur. E-posta ile bize başvurabilirsiniz (8. bölüm).</li>
+</ul>
+<h3 id="tr-1">1. Ne topluyoruz, neden, ve nereye gidiyor</h3>
+<p>Aşağıdaki bazı tanımlayıcılar (örneğin reklam kimliği), kim olduğunuzu bize söylemese de yasa kapsamında kişisel veri sayılabilir. Bunlara kişisel veri gibi davranıyoruz.</p>
+<h4 id="tr-1-1">1.1 Reklamlar ve reklam kimliği (Google AdMob)</h4>
+<p>Oyun reklamları Google Mobile Ads SDK'sı (Google AdMob) ile gösterir. Reklam istemek ve göstermek, reklamları ölçmek ve sahtekârlığı önlemek için SDK şunları toplar ve Google'a gönderir:</p>
+<ul>
+<li>IP adresiniz (Google bundan genel konumunuzu tahmin edebilir),</li>
+<li>cihazınızın reklam kimliği (Android reklam kimliği; iOS'ta, yalnızca izlemeye izin verdiyseniz IDFA) ve uygulama seti kimliği (app set ID),</li>
+<li>reklamlarla ve uygulamayla etkileşiminiz (örneğin uygulamanın açılması, dokunmalar, video izlemeleri),</li>
+<li>tanılama bilgileri (çökme günlükleri, uygulama açılış süresi, takılma oranı, enerji kullanımı).</li>
+</ul>
+<p>Bu, 3. bölümde anlatılan onay adımından sonra gerçekleşir. Amaçlar: reklamcılık, analitik ve sahtekârlığın önlenmesi. Ödüllü videolar isteğe bağlıdır. "Reklamları Kaldır" satın alması, koşular arasındaki reklamları ve lobideki afişi kaldırır.</p>
+<h4 id="tr-1-2">1.2 Analitik (Google Analytics for Firebase)</h4>
+<p>Oyunun nasıl oynandığını anlamak ve onu geliştirmek için Google Analytics for Firebase kullanıyoruz. Şunları alır:</p>
+<ul>
+<li>oyunun kendi olayları: bir koşunun başlaması ve bitmesi (metre ve altın ile), mağaza, sandık, görev, sezon pasosu ve reklam akışındaki adımlar, eşya kimlikleri ve oyun içi para birimiyle fiyatlar. Bu olaylar ad, e-posta adresi veya kullanıcı kimliği içermez;</li>
+<li>SDK'nın otomatik topladıkları: bir uygulama örneği kimliği (app-instance ID), (maskelenmiş) IP adresinizden türetilen yaklaşık konum, cihaz modeli, işletim sistemi ve uygulama sürümü, ilk açılış ve oturum başlangıcı, ve uygulama içi satın alma olayları;</li>
+<li>Android'de reklam kimliği, ancak yalnızca reklam depolamasına izin verdiyseniz.</li>
+</ul>
+<p>Analitikte kullanıcı kimliği tanımlamıyoruz. Toplama oyunda varsayılan olarak kapalıdır ve yalnızca 3. bölümdeki kurallar izin verdiğinde açılır. Onay yanıtınız belli olmadan önce gerçekleşen olaylar telefonunuzda bekletilir; yanıt gelince gönderilir veya atılır.</p>
+<h4 id="tr-1-3">1.3 Çökme raporları (Firebase Crashlytics)</h4>
+<p>Oyun çöktüğünde veya bir hata yakalandığında Crashlytics, Google'a yığın izi (stack trace), ilgili uygulama durumu, cihaz ve işletim sistemi bilgileri ve bir Crashlytics kurulum kimliği (rastgele bir UUID) içeren bir rapor gönderir. Oyun iki etiket ekler: sürüm türü (yayın, test veya geliştirme) ve oyun motorunun sürümü. Analitik açıksa, son analitik olayları iz kırıntısı olarak eklenir. Oyuncu kimliğiniz bilinçli olarak <strong>eklenmez</strong>. Çökme raporları oyunun çalışır kalması için gerekli olduğundan her oyuncudan gönderilir; onay formuyla kontrol edilmez.</p>
+<h4 id="tr-1-4">1.4 Sunucudan oyun ayarları (Firebase Remote Config ve Installations)</h4>
+<p>Oyun, başlangıçta, en fazla 12 saatte bir Firebase Remote Config'ten ayarları ister. Değerleri seçmek için Google'a ülke kodunuz, dil kodunuz, saat diliminiz, işletim sistemi sürümünüz, uygulama kimliği ve paket adı ile bir Firebase kurulum kimliği gider (Google bu kimliğin bir kullanıcıyı veya fiziksel cihazı benzersiz biçimde tanımlamadığını belirtir).</p>
+<h4 id="tr-1-5">1.5 Anonim oyuncu kimliği (Firebase Authentication)</h4>
+<p>Oyun arka planda her kurulum için bir anonim hesap oluşturur. Bu yalnızca rastgele bir kimliktir: e-posta adresi, ad, telefon numarası, Google hesabı veya Apple hesabı söz konusu değildir. Hesap oluşturulurken Google'a IP adresiniz ve kullanıcı aracınız (user agent) gider (kötüye kullanımı önlemek için). iOS'ta anonim hesap, oyunu yeniden kursanız da korunur; Android'de, Android'in kendi yedeği geri yüklemedikçe oyunun verileriyle birlikte kaybolur.</p>
+<h4 id="tr-1-6">1.6 Sıralamalar (Cloud Firestore)</h4>
+<p>Koşulardan sonra oyun, anonim kimliğinizle, veritabanımıza (Google tarafından barındırılan Cloud Firestore) şunları gönderir: metre cinsinden en iyi yüksekliğiniz, bugünkü Günlük Koşu'daki en iyi skorunuz, kahramanınızın giydiği en fazla altı eşya kimliği ve sunucu saati. Bu sıralamaları <strong>diğer oyuncular görebilir</strong>: kaydınız, skor ve giyilen eşyalarla birlikte "Player XXXX" (kimliğinizin ilk dört karakteri) olarak görünür. Adınız veya e-posta adresiniz bunun hiçbir parçası değildir.</p>
+<h4 id="tr-1-7">1.7 Kayıt dosyanızın bulut kopyası (Cloud Firestore)</h4>
+<p>En fazla dakikada bir ve oyun duraklatıldığında, oyun kayıt dosyanızın bir kopyasını anonim kimliğinizle yükler: altın, elmas, eşyalar, ilerleme, ayarlar, en iyi yüksekliğiniz, koşu sayısı ve verilmiş satın almaların mağaza işlem kimlikleri (bir satın alma hiçbir zaman iki kez verilmesin diye). Bu kopyayı yalnızca aynı anonim kimlik okuyabilir. Kopya, yalnızca aynı anonim kimlikle oturum açan, oyunun yeni bir kurulumuna geri yüklenir.</p>
+<h4 id="tr-1-8">1.8 Satın almalar</h4>
+<p>Ödemeleri Google Play veya Apple App Store, kendi şartları ve gizlilik politikaları uyarınca işler. Oyun kartınızı veya ödeme bilgilerinizi hiçbir zaman görmez. Oyun elmas paketleri, bir Başlangıç Paketi, Reklamları Kaldır, Sezon Pasosu Premium ve bir Kral Paketi satar; abonelik yoktur. Oyun, kayıt dosyanızda ve bulut kopyasında yalnızca hangi eşyaların satın alındığını ve mağazanın işlem kimliklerini tutar. Analitik açıkken (3. bölüm) oyunun satın alma olayları (ürün kimliği) ve Google Analytics'in otomatik uygulama içi satın alma olayları da kaydedilir. Oyunun kullandığı satın alma kitaplığı (Unity Technologies'in Unity In-App Purchasing paketi), bir satın almanın ürün kimliğini, mağazanın işlem kimliğini ve mağaza makbuzunu temel cihaz bilgileriyle birlikte Unity'nin sunucularına gönderebilir.</p>
+<h4 id="tr-1-9">1.9 Toplamadıklarımız</h4>
+<p>Ad, e-posta adresi, adres, telefon numarası, rehber, fotoğraf veya video, ses, dosyalar, takvim, mesajlar, web gezinti geçmişi, sağlık verileri, ödeme kartı bilgileri, kesin konum.</p>
+<h3 id="tr-2">2. Verileri kimler alıyor</h3>
+<div class="tablewrap"><table>
+<thead><tr><th scope="col">Sağlayıcı</th><th scope="col">Ne alıyor</th><th scope="col">Politikası</th></tr></thead>
+<tbody>
+<tr><td>Google (Google Mobile Ads / AdMob, User Messaging Platform)</td><td>1.1'deki reklam verileri ve onay yanıtınız</td><td><a href="https://policies.google.com/technologies/partner-sites" rel="noopener noreferrer">Google'ın, hizmetlerini kullanan uygulamalardan gelen bilgileri kullanımı</a>, <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Gizlilik Politikası</a></td></tr>
+<tr><td>Google (Firebase: Analytics, Crashlytics, Remote Config, Installations, Authentication)</td><td>1.2'den 1.5'e kadar olan veriler, hizmet sağlayıcımız olarak</td><td><a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer">Firebase'de Gizlilik ve Güvenlik</a>, <a href="https://support.google.com/analytics/answer/6004245" rel="noopener noreferrer">Google Analytics: verilerinizin korunması</a></td></tr>
+<tr><td>Google (Cloud Firestore, veritabanımız)</td><td>1.6 ve 1.7'deki sıralamalar ve kayıt kopyası, hizmet sağlayıcımız olarak</td><td><a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer">Firebase'de Gizlilik ve Güvenlik</a></td></tr>
+<tr><td>Google Play / Apple App Store</td><td>satın almalar, mağaza tarafından yürütülür</td><td><a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Gizlilik Politikası</a>, <a href="https://www.apple.com/legal/privacy/" rel="noopener noreferrer">Apple Gizlilik Politikası</a></td></tr>
+<tr><td>Unity Technologies (Unity In-App Purchasing)</td><td>1.8'deki satın alma verileri</td><td><a href="https://unity.com/legal/privacy-policy" rel="noopener noreferrer">Unity Gizlilik Politikası</a></td></tr>
+</tbody>
+</table></div>
+<p>Reklam SDK'sı, 1.1'deki verileri reklamcılık, analitik ve sahtekârlığın önlenmesi için Google ile paylaşır. Firebase verileri bizim adımıza hizmet sağlayıcı olarak işler. Diğer oyuncular yalnızca 1.6'da anlatılanı görür.</p>
+<p>Ayrıca yasa gerektirdiğinde (örneğin bir celbe veya benzer bir yasal süreci yanıtlamak için), haklarımızı, sizin veya başkalarının güvenliğini korumak, sahtekârlığı soruşturmak veya bir resmî talebi yanıtlamak için iyi niyetle gerekli olduğuna inandığımızda, ve adımıza çalışan, bu politikanın kurallarına uymayı kabul etmiş güvenilir hizmet sağlayıcılara veri açıklayabiliriz.</p>
+<h3 id="tr-3">3. Onay ve tercihleriniz</h3>
+<p><strong>Reklamlar.</strong> Yasa gerektirdiğinde (Avrupa Ekonomik Alanı, Birleşik Krallık, İsviçre ve bazı ABD eyaletleri) Google'ın onay mesajı, oyunu ilk açtığınızda, herhangi bir reklam istenmeden önce gösterilir. Yanıtınızı istediğiniz zaman oyunda <strong>Ayarlar → Gizlilik</strong> altından değiştirebilirsiniz: bir onay mesajı geçerliyse bu, seçeneklerinizi yeniden açar; aksi halde bu politikayı açar.</p>
+<p><strong>iPhone ve iPad.</strong> Oyun, sistemin Uygulama İzleme Şeffaflığı (App Tracking Transparency) istemiyle, diğer şirketlerin uygulama ve web sitelerinde sizi izleyip izleyemeyeceğini sorar. Reklam tanımlayıcısı (IDFA) yalnızca izin verirseniz okunur. Bunu istediğiniz zaman sistem ayarlarında Gizlilik ve Güvenlik → İzleme altından değiştirebilirsiniz (<a href="https://support.apple.com/en-us/102420" rel="noopener noreferrer">Apple: bir uygulama etkinliğinizi izlemek isterse</a>).</p>
+<p><strong>Android.</strong> Reklam kimliğini cihazınızın ayarlarından silebilir veya sıfırlayabilirsiniz (menü yolu cihaza ve Android sürümüne göre değişir; genellikle Gizlilik veya Google → Reklamlar altındadır). Kişiselleştirilmiş reklamları <a href="https://myadcenter.google.com/" rel="noopener noreferrer">Google Reklam Ayarları</a> sayfasından yönetebilirsiniz. Kişiselleştirilmiş reklamları kapatmak reklamları kaldırmaz.</p>
+<p><strong>Analitik.</strong> Analitik onay yanıtını izler:</p>
+<ul>
+<li>Onay mesajı gerekmeyen yerlerde analitik açıktır.</li>
+<li>Avrupa kurallarının geçerli olduğu yerlerde (AEA, Birleşik Krallık) analitik, yalnızca cihazınızda bilgi depolanmasına ve bilgiye erişilmesine izin verirseniz açıktır; reklamla ilgili sinyaller ilgili amaçlar için tercihlerinizi izler. Bu izin olmadan hiçbir şey gönderilmez.</li>
+<li>Onay mesajına yanıt vermediyseniz analitik kapalıdır.</li>
+<li>Oyun onayın gerekip gerekmediğini anlayamıyorsa (hiçbir yanıt yoksa), analitik yalnızca reklam istenebiliyorsa ve telefonunuz açıkça AEA, Birleşik Krallık ve İsviçre dışında kurulmuşsa (SIM kart, şebeke, dil ve saat dilimi) açıktır. O zaman yalnızca analitik depolaması kullanılır; tüm reklam sinyalleri reddedilir, yani Analytics'e reklam kimliği ulaşmaz. Herhangi bir Avrupa sinyali, ya da hiç sinyal olmaması, analitiği kapalı tutar.</li>
+</ul>
+<p><strong>Çökme raporları</strong> onay mesajıyla kontrol edilmez (bkz. 1.3). Oyuncu kimliği taşımazlar.</p>
+<p><strong>Oyunu kaldırmak</strong>, oyunun yaptığı tüm toplamayı durdurur. Sunucularımızda veya Google'da zaten saklanan verileri kendiliğinden silmez; bkz. 4 ve 8. bölümler.</p>
+<h3 id="tr-4">4. Verileri ne kadar saklıyoruz</h3>
+<ul>
+<li><strong>Telefonunuzda:</strong> oyunu kaldırana veya verilerini silene kadar.</li>
+<li><strong>Sıralamalar ve kayıt dosyanızın bulut kopyası:</strong> silmemizi isteyene kadar ya da oyunun çevrim içi hizmeti kapatılana kadar saklanır. Siz istediğinizde sileriz (8. bölüm).</li>
+<li><strong>Analitik verileri:</strong> Google tarafından Firebase ayarlarımızda belirlenen süre boyunca saklanır; bu süre en fazla 14 aydır.</li>
+<li><strong>Çökme raporları, reklam verileri ve Google'da tutulan diğer veriler:</strong> Google tarafından kendi şartları uyarınca saklanır (2. bölüm). Firebase, oturum açılırken kaydedilen IP adreslerini birkaç hafta sakladığını belirtir.</li>
+<li><strong>Satın alma kayıtları:</strong> Google Play veya Apple tarafından kendi politikaları uyarınca saklanır; oyun, 1.7'de anlatılan işlem kimliklerini kayıt dosyanız var olduğu sürece tutar.</li>
+</ul>
+<h3 id="tr-5">5. Çocuklar</h3>
+<p>Oyunun Google Play sayfası yetişkinlere (18 yaş ve üzeri) yöneliktir. Oyun 13 yaşın altındaki çocuklara yönelik değildir ve çocuklardan bilerek kişisel bilgi toplamıyoruz. Bir çocuğun oyunu kullandığına ve hakkında veri toplandığına inanıyorsanız, gerekli işlemi yapabilmemiz için lütfen 11. bölümdeki adrese yazın. Ülkenizin yasası kişisel verilerin işlenmesine onay vermek için asgari bir yaş belirliyorsa (bazı ülkelerde 16'ya kadar), oyunu kullanmak için bu yaşa ulaşmış olmanız veya ebeveyninizin ya da vasinizin sizin adınıza onay vermesi gerekir.</p>
+<h3 id="tr-6">6. Uluslararası aktarımlar</h3>
+<p>Google ve bağlı şirketleri verileri Amerika Birleşik Devletleri'nde ve faaliyet gösterdikleri diğer ülkelerde işler; bu nedenle verileriniz ülkenizin dışına çıkabilir. Google, kullandığı güvenceleri (örneğin standart sözleşme maddeleri ve AB-ABD ile İsviçre-ABD Veri Gizliliği Çerçevelerine sertifikasyonu) 2. bölümde bağlantısı verilen belgelerde açıklar. Veritabanımız (Cloud Firestore) Google'ın europe-west1 bölgesinde (Belçika, Avrupa Birliği) barındırılır.</p>
+<h3 id="tr-7">7. Güvenlik</h3>
+<p>Oyunun gönderdiği tüm veriler HTTPS (TLS) ile iletilir. Kayıt dosyanızın bulut kopyası yalnızca aynı anonim kimlikle okunabilir. İşlediğimiz bilgileri korumak için fiziksel, elektronik ve usule ilişkin önlemler kullanıyoruz; ancak hiçbir sistem tamamen güvenli değildir.</p>
+<h3 id="tr-8">8. Haklarınız, erişim veya silme nasıl istenir</h3>
+<p>Yaşadığınız yere bağlı olarak verilerinize erişim isteme, düzeltilmesini veya silinmesini isteme, işlenmesine itiraz etme veya kısıtlanmasını isteme, verdiğiniz bir onayı geri çekme (3. bölümde anlatıldığı gibi istediğiniz zaman) ve veri koruma kurumunuza şikâyette bulunma haklarına sahip olabilirsiniz. Buna, verilerine erişme, düzeltme veya silme hakkı olan Avrupa Ekonomik Alanı'ndaki kullanıcılar da dahildir.</p>
+<p><strong>Oyunda verilerinizi silmek veya dışa aktarmak için bir düğme yoktur.</strong> Erişim veya silme istemek için <strong>hanxdestek@gmail.com</strong> adresine yazın. Makul bir sürede yanıtlarız. Verileriniz adınız veya e-posta adresiniz altında değil, rastgele bir kimlik altında tutulur; bu yüzden onları ancak o kimliği belirleyebilirsek bulabiliriz. Oyun bu kimliği göstermediği için lütfen e-postanızda hangi oyundan söz ettiğinizi, telefonunuzun modelini, oyunu ilk kez yaklaşık ne zaman oynadığınızı oyunun gösterdiği en yüksek yüksekliğinizi ve görebiliyorsanız Sıralama ekranındaki kaydınızın adını ("Player XXXX") yazın. Kaydınızı bu bilgilerle ararız. Verilerinizi makul bir kesinlikle belirleyemezsek bunu size bildiririz. Oyunu telefonunuzdan kaldırmak cihazda tutulan kopyayı siler.</p>
+<p>Reklam kimliğini sıfırlamayı ve onayı değiştirmeyi istediğiniz zaman kendiniz yapabilirsiniz (3. bölüm).</p>
+<h3 id="tr-9">9. Değişiklikler</h3>
+<p>Bu politikayı güncelleyebiliriz. Bunu, yeni sürümü yeni bir yürürlük tarihiyle bu sayfada yayımlayarak yaparız; lütfen arada bir göz atın. Bir değişiklikten sonra oyunu kullanmaya devam etmeniz, yasanın onayınızı gerektirdiği durumlar dışında, değişikliği kabul ettiğiniz anlamına gelir: reklamlar ve analitik her zaman onay tercihlerinize bağlı kalır.</p>
+<h3 id="tr-10">10. Eski sürümlerin oyuncuları (1.x)</h3>
+<p>2.0 sürümü cihazınızda eskisinin yerini alana kadar, Hantro: Sky Jumper'ın eski sürümü hâlâ yayında olabilir ve kayıtlı bir e-posta hesabı kullanabilir. Bu sürümler için önceki gizlilik politikası (yürürlük 2026-02-20) şunları söylüyordu:</p>
+<ul>
+<li>Uygulama IP adresinizi, cihaz tanımlayıcılarını ve cihaz bilgilerini, kullanım verilerini (ziyaret edilen sayfalar, oturum süresi, zaman damgaları) ve işletim sistemi ile cihaz türünü toplayabilir. Kesin konum verisi toplamaz.</li>
+<li>Hizmet Sağlayıcı, e-posta adresi (hesap kullanılıyorsa) ile kullanıcı kimliği veya profil verileri gibi kişisel olarak tanımlanabilir bilgiler isteyebilir.</li>
+<li>Uygulama Google AdMob (reklamcılık) ve Firebase Analytics (kullanım analitiği) kullandı. Gerektiğinde, Apple'ın Uygulama İzleme Şeffaflığı çerçevesine uygun olarak onay istendi.</li>
+<li>Veriler hizmeti sunmak için gerekli olduğu sürece ve sonrasında makul bir süre saklanır. Uygulamayı kaldırarak toplamayı durdurabilirsiniz ve silme talebini hanxdestek@gmail.com adresine iletebilirsiniz.</li>
+</ul>
+<ul>
+<li>Kayıtlı bir hesap için bu sürümler ayrıca sunucularımızda (Google Firebase) seçtiğiniz oyuncu adını, oyun ilerlemenizi ve oyun içi bakiyelerinizi ve sıralama puanlarınızı saklar; diğer oyuncular sıralamalarda oyuncu adınızı ve puanlarınızı görebilir.</li>
+</ul>
+<p>Bu politikanın 5, 7, 8, 9 ve 11. bölümleri eski sürümler için de geçerlidir.</p>
+<h3 id="tr-11">11. İletişim</h3>
+<p>Uygulamada gizlilikle ilgili sorularınız veya bu politika hakkındaki sorularınız için HanX Games'e <strong>hanxdestek@gmail.com</strong> adresinden yazın.</p>
+<p><strong>Yürürlük tarihi:</strong> 3 Aralık 2026</p>
+</section>
 
-<div class="section">
-<h2>Children's Privacy</h2>
-<p>The Application is not intended for children under 13. No data is knowingly collected from children.</p>
-</div>
-
-<div class="section">
-<h2>Security</h2>
-<p>Appropriate safeguards are used to protect user data.</p>
-</div>
-
-<div class="section">
-<h2>Your Rights (EEA)</h2>
-<p>Users in the European Economic Area have rights to access, correct, or delete their data.</p>
-</div>
-
-<div class="section">
-<h2>Changes</h2>
-<p>This policy may be updated periodically. Continued use implies acceptance.</p>
-</div>
-
-<div class="section">
-<h2>Contact</h2>
-<p>Email: hanxdestek@gmail.com</p>
-</div>
-
-<div class="footer">
-<p>Effective Date: 2026-02-20</p>
-</div>
-
+<footer>
+<p lang="en">HanX Games – <a href="mailto:hanxdestek@gmail.com">hanxdestek@gmail.com</a></p>
+</footer>
+</main>
 </body>
 </html>
